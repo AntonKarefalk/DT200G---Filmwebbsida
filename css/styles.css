@@ -74,3 +74,22 @@ footer {
     padding: 20px;
     margin-top: 40px;
 }
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .video-part, .questions {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
